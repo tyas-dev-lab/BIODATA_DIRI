@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Construct Archuve - biodata pribadi dengan antarmuka 2D futuristik terinspirasi Punishing Gray Raven.">
+    <meta name="theme-color" content="#111317">
+    <title>Construct Archive | Personal Database</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2? family-Rajdhani:wht@400;500;600;700&family-inter:wght@400;500;600;700;&display-swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-symbol">CA<span>//</span>001</div>
+            <p>INITIALIZING PERSONAL ARCHIVE</p>
+            <div class="loader-line"><span></span></div>
+        </div>
+    </div>
+
+    <div class="scanline" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+<header class="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-icon">◆</span> CONSTRUCT <b>ARCHIVE</b>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Buka menu" aria-expanded="false">☰</button>
+     <nav class="navigation" id="navigation" aria-label="Navigasi utama">
+      <a class="nav-link active" href="#home">HOME</a>
+      <a class="nav-link" href="#personal">BIODATA</a>
+      <a class="nav-link" href="#family">KELUARGA</a>
+      <a class="nav-link" href="#education">PENDIDIKAN</a>
+      <a class="nav-link" href="#skills">KEAHLIAN</a>
+      <a class="nav-link" href="#contact">KONTAK</a>
+    </nav>
+
+    <div class="topbar-tools">
+      <div class="clock"><i></i><time id="liveClock">--:--:--</time></div>
+      <button class="theme-button" id="themeButton" type="button" aria-label="Ganti tema terang atau gelap">☾</button>
+    </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+         <section class="hero section-wrap" id="home">
+            <div class="hero-grid" aria-hidden="true"></div>
+            <div class="hero-content reveal">
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    PERSONAL DATABASE / ACCESS GRANTED
+                </p>
+
+                <p class="hero-overline">WELCOME TO MY</p>
+                <h1>COMANDANT<br><span>DATABASE</span></h1>
+
+                <p class="hero-text">
+                    sebuah arsip digital yang menyimpan identitas, perjalanan pendidikan,kemampuan,pengalaman, dan cerita pribadi.
+                </p>
+
+                <div class="hero-button">
+                    <a class="button button-red" href="#personal">ACCESS PROFILE <span></span></a>
+                    <a class="button button-ghost" href="#contact">CONTACT</a>
+                </div>
+                <div class="hero-metadata">
+                    <span>ERCHIVE ID <b>CA-001</b></span>
+                    <span>STATUS <b>2026.01</b></span>
+                </div>
+            </div>
+
+            <aside class="hero-card reveal">
+                <div class="card-cap">
+                    <span>IDENTITY PREVIEW</span>
+                    <span>NO. 001 / 001</span>
+                </div>
+
+                <div class="hero image">
+                    <img src="foto-profil.jpeg" alt="Foto Profil" onerror="this.style.display=`none`;this.nextElementSibling.hidden=false">
+                    <div class="image-placeholder" hidden>
+                <span>◇</span>
+                <small>/foto-profil.jpeg</small>
+          </div>
+                    <div class="image-stamp">PERSONAL<br>RECORD</div>
+        </div>
+
+        <div class="card-cap">
+          <span>USER PROFILE</span>
+          <span class="green">● VERIFIED DATA</span>
+        </div>
+
+        <span class="vertical-code">PGR // ARCHIVE SYSTEM</span>
+      </aside>
+
+        <a class="scroll-hint" href="#personal">
+        <span></span> SCROLL TO EXPLORE
+      </a>
+    
+                    </div>
+                </div>
+            </aside>
+         </section>
+
+         <!-- DATA PRIBADI -->
+          <section class="content-section section-wrap" id="personal">
+            <div class="section-title reveal">
+                <span>01 / IDENTITY</span>
+                <h2>DATA <em>PRIBADI</em></h2>
+                <p>Informasi dasar mengenai identitas pemilik arsip</p>
+
+            </div>
+
+            <div class="grid two-col">
+                <article class="panel profile-panel reveal">
+                    <div class="panel-heading">
+                        <b>PERSONAL PROFILE</b>
+                        <span class="count-tag">MIN. 12 DATA</span>
+                    </div>
+
+                    <div class="profile-image">
+                        <img src="foto-diri.jpeg" alt="foto diri" onerror="this.style.display=`none`;this.nextElementSibling.hidden=false">
+                        <div class="image-placeholder" hidden>
+                            <span>◇</span>
+                            <b>FOTO PROFIL</b>
+                            <small><foto-diri.jpge></small>
+                        </div>
+                    </div>
+
+                    <h3>Ratna Kusuma Ning Tyas Nusantara</h3>
+                    <p class="profile-subtitle">NAMA PANGGILAN: TYAS / STUDENT</p>
+
+                    <div class="profile-status">
+                        <span>RECORD STATUS</span>
+                        <b class="green">● ACTIVE</b>
+                    </div>
+                </article>
+
+                <article class="panel reveal">
+                    <div class="panel-heading">
+                        <b>IDENTITY RECORD</b>
+                        <span class="panel-code">DATA 001</span>
+                    </div>
+
+                  <dl class="data-list">
+            <div><dt>Nama lengkap:</dt><dd>Ratna Kusuma ning tyas nusantara</dd></div>
+            <div><dt>Nama panggilan:</dt><dd>Tyas</dd></div>
+            <div><dt>Tempat lahir:</dt><dd>Timika</dd></div>
+           
+            <div class="data-row">
+            <span>Tanggal lahir:</span>
+            <input type="date" id="tanggalLahir">
+            </div>
+
+            <div class="data-row">
+            <span>Umur:</span>
+            <span id="umur">-</span>
+            </div>
+
+               
+            <div><dt>Jenis kelamin:</dt><dd>female</dd></div>
+            <div><dt>Agama:</dt><dd>Islam</dd></div>
+            <div><dt>Kewarganegaraan</dt><dd>Indonesia</dd></div>
+            <div><dt>Suku:</dt><dd>Jawa</dd></div>
+            <div><dt>Golongan darah:</dt><dd>-</dd></div>
+            <div><dt>Tinggi dan berat badan:</dt><dd>156cm / 46kg</dd></div>
+            <div><dt>Status pernikahan:</dt><dd>Belum menikah</dd></div>
+          </dl>
+
+        
+            </article>
+            </div>
+          </section>
+
+
+    <!--ALAMAT DAN KONTAK-->
+  
+    <section class="content-section alt-section section-wrap" id="address">
+      <div class="section-title reveal">
+        <span>02 / LOCATION & CONTACT</span>
+        <h2>ALAMAT & <em>KONTAK</em></h2>
+        <p>Alamat asal, domisili, dan saluran komunikasi.</p>
+        </div>
+
+      <article class="panel reveal">
+        <div class="panel-heading">
+          <b>LOCATION AND COMMUNICATION RECORD</b>
+          <span class="count-tag">MIN. 8 DATA</span>
+        </div>
+        
+        <div class="grid two-col">
+          <dl class="data-list">
+            <div><dt>Alamat asal lengkap</dt><dd>Jalan GSI, RT: 029/ RW: 001, kelurahan: Kamoro Jaya, kecamatan: Wania, kabupaten: Mimika, provinsi: Papua tengah, kode pos<99910/dd></div>
+            <div><dt>Alamat domisili / kos</dt><dd>SP 1, GSI</dd></div>
+            <div><dt>Nomor HP / WhatsApp</dt><dd>08xxxxxxxxxx</dd></div>
+            <div><dt>Email pribadi</dt><dd>nusantaratyas@gmail.com</dd></div>
+          </dl>
+
+          <dl class="data-list">
+            <div><dt>Email kampus</dt><dd>poltek.amamaparetimika@gmail.com</dd></div>
+            <div><dt>Instagram</dt><dd>yass_4951</dd></div>
+          </dl>
+        </div>
+
+         <p class="privacy-note">
+          PRIVACY NOTICE: Hindari menampilkan alamat lengkap dan nomor pribadi di website publik.
+        </p>
+      </article>
+    </section>
+
+      <!-- DATA KELUARGA -->
+    <section class="content-section section-wrap" id="family">
+      <div class="section-title reveal">
+        <span>03 / FAMILY RECORD</span>
+        <h2>DATA <em>KELUARGA</em></h2>
+        <p>Informasi anggota keluarga dan kontak wali.</p>
+      </div>
+
+       <article class="panel reveal">
+        <div class="panel-heading">
+          <b>FAMILY DATABASE</b>
+          <span class="count-tag">MIN. 8 DATA</span>
+        </div>
+
+         <div class="grid two-col">
+          <dl class="data-list">
+            <div><dt>Nama ayah</dt><dd>Sugeng winarto</dd></div>
+            <div><dt>Pekerjaan ayah</dt><dd>Petani</dd></div>
+            <div><dt>Nama ibu</dt><dd>Fatmawati</dd></div>
+            <div><dt>Pekerjaan ibu</dt><dd>IRT</dd></div>
+          </dl>
+
+           <dl class="data-list">
+            <div><dt>Jumlah saudara</dt><dd>1</dd></div>
+            <div><dt>Nama wali</dt><dd>Sugeng winarto</dd></div>
+            <div><dt>Nomor kontak wali</dt><dd>0812*******</dd></div>
+            <div><dt>Alamat orang tua</dt><dd>SP 1, GSI</dd></div>
+          </dl>
+        </div>
+      </article>
+    </section>
+
+    <!-- RIWAYAT PENDIDIKAN -->
+    <section class="content-section alt-section section-wrap" id="education">
+      <div class="section-title reveal">
+        <span>04 / ACADEMIC HISTORY</span>
+        <h2>RIWAYAT <em>PENDIDIKAN</em></h2>
+        <p>Ringkasan jenjang pendidikan dan detail setiap sekolah.</p>
+      </div>
+
+      <article class="panel table-panel reveal">
+        <div class="panel-heading">
+          <b>EDUCATION SUMMARY</b>
+          <span class="count-tag">ACADEMIC LOG</span>
+        </div>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Jenjang</th>
+                <th>Nama institusi</th>
+                <th>Tahun masuk</th>
+                <th>Tahun lulus</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr><td>TK / PAUD</td><td>TK DDI ad-nurul islam</td><td>20XX</td><td>20XX</td><td><span class="table-state">SELESAI</span></td></tr>
+              <tr><td>SD / MI</td><td>SD inpress timika 1</td><td>20XX</td><td>20XX</td><td><span class="table-state">SELESAI</span></td></tr>
+              <tr><td>SMP / MTs</td><td>SMP Negeri 5 mimika</td><td>20XX</td><td>20XX</td><td><span class="table-state">SELESAI</span></td></tr>
+              <tr><td>SMA / SMK / MA</td><td>SMK Amamapare</td><td>20XX</td><td>20XX</td><td><span class="table-state">SELESAI</span></td></tr>
+              <tr><td>Perguruan tinggi</td><td>Politeknik Amamapare</td><td>20XX</td><td>Sekarang</td><td><span class="table-state current">AKTIF</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+       <div class="accordion-list">
+
+        <article class="panel accordion-item reveal">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span><b>01</b> PENDIDIKAN TK / PAUD <small>MIN. 4 DATA</small></span>
+            <strong>+</strong>
+          </button>
+
+          <div class="accordion-body">
+            <dl class="data-list compact">
+              <div><dt>Nama TK</dt><dd>TK DDI ad-nurul islam</dd></div>
+              <div><dt>Kota Timika/ kabupaten Mimika</dt><dd>SP 1</dd></div>
+              <div><dt>Tahun masuk dan lulus</dt><dd>20XX – 20XX</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="panel accordion-item reveal">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span><b>02</b> PENDIDIKAN SD / MI <small>MIN. 6 DATA</small></span>
+            <strong>+</strong>
+          </button>
+
+          <div class="accordion-body">
+            <dl class="data-list compact">
+              <div><dt>Nama sekolah</dt><dd>SD inpress timika 1</dd></div>
+             <div><dt>Alamat sekolah</dt><dd>SP 1</dd></div>
+              <div><dt>Tahun masuk dan lulus</dt><dd>20XX – 20XX</dd></div>
+            </dl>
+          </div>
+        </article>  
+
+         <article class="panel accordion-item reveal">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span><b>03</b> PENDIDIKAN SMP / MTs <small>MIN. 6 DATA</small></span>
+            <strong>+</strong>
+          </button>
+
+          <div class="accordion-body">
+            <dl class="data-list compact">
+              <div><dt>Nama sekolah</dt><dd>SMP Negeri 5 Mimika</dd></div>
+              <div><dt>Alamat sekolah</dt><dd>SP 4</dd></div>
+              <div><dt>Tahun masuk dan lulus</dt><dd>20XX – 20XX</dd></div>
+              <div><dt>Ekstrakurikuler / OSIS</dt><dd>Drumband</dd></div>
+              <div><dt>Pelajaran favorit</dt><dd>Bahasa indonesia</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="panel accordion-item reveal">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span><b>04</b> PENDIDIKAN SMA / SMK / MA <small>MIN. 8 DATA</small></span>
+            <strong>+</strong>
+          </button>
+
+          <div class="accordion-body">
+            <dl class="data-list compact">
+              <div><dt>Nama sekolah dan jenis</dt><dd>SMK Amamapare</dd></div>
+              <div><dt>Jurusan / peminatan</dt><dd>TKJ</dd></div>
+              <div><dt>Alamat sekolah</dt><dd>Mapuru jaya</dd></div>
+              <div><dt>Tahun masuk dan lulus</dt><dd>20XX – 20XX</dd></div>
+              <div><dt>Tempat PKL / prakerin</dt><dd>Ithsaninfotika</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="panel accordion-item reveal">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span><b>05</b> PERGURUAN TINGGI <small>MIN. 12 DATA</small></span>
+            <strong>+</strong>
+          </button>
+
+           <div class="accordion-body">
+            <dl class="data-list compact">
+              <div><dt>Nama perguruan tinggi</dt><dd>Politeknik Amamapare</dd></div>
+              <div><dt>Jurusan / fakultas</dt><dd>Teknik</dd></div>
+              <div><dt>Program studi</dt><dd>Teknologi Rekayasa Internet</dd></div>
+              <div><dt>Jenjang</dt><dd>D4</dd></div>
+              <div><dt>NIM</dt><dd>265830340008</dd></div>
+              <div><dt>Angkatan dan semester</dt><dd>2026/2027 semester 1</dd></div>
+              <div><dt>Dosen pembimbing akademik</dt><dd>Syawal aprian, S.KOM.,M.KOM</dd></div>
+              <div><dt>Status</dt><dd>Aktif</dd></div>
+              <div><dt>IPK sementara</dt><dd>-</dd></div>
+              <div><dt>Mata kuliah favorit</dt><dd>Bahasa inggris</dd></div>
+              <div><dt>Rencana topik tugas akhir</dt><dd>-</dd></div>
+              <div><dt>Target tahun lulus</dt><dd>2030(amiin)</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+     <!-- ORGANISASI -->
+    <section class="content-section section-wrap" id="organization">
+      <div class="section-title reveal">
+        <span>05 / ACTIVITIES</span>
+        <h2>ORGANISASI & <em>KEPANITIAAN</em></h2>
+        <p>Pengalaman berorganisasi dan kontribusi dalam kegiatan.</p>
+      </div>
+       <article class="panel reveal">
+        <div class="panel-heading">
+          <b>ORGANIZATION RECORD</b>
+          <span class="count-tag">MIN. 3 DATA</span>
+        </div>
+
+        <div class="grid three-col">
+          <div class="mini-record">
+            <span>01 / ORGANIZATION</span>
+            <h3>Nama organisasi</h3>
+            <p>HIMA.</p>
+          </div>
+
+           <div class="mini-record">
+            <span>02 / POSITION</span>
+            <h3>Jabatan</h3>
+            <p>-</p>
+          </div>
+
+           <div class="mini-record">
+            <span>03 / PERIOD</span>
+            <h3>Periode tahun</h3>
+            <p>2026 – sekarang.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+      <!-- PRESTASI -->
+    <section class="content-section alt-section section-wrap" id="achievements">
+      <div class="section-title reveal">
+        <span>06 / ACHIEVEMENTS</span>
+        <h2>PRESTASI & <em>SERTIFIKAT</em></h2>
+        <p>Pencapaian akademik, nonakademik, dan sertifikasi.</p>
+      </div>
+       <div class="grid three-col">
+        <article class="panel mini-record reveal">
+          <span>ACHIEVEMENT 01</span>
+          <h3>sertifikasi</h3>
+          <p>TUTOR</p>
+        </article>
+
+        <article class="panel mini-record reveal">
+          <span>ACHIEVEMENT 02</span>
+          <h3>Penyelenggara dan tingkat</h3>
+          <p>Kegiatan penyampaian materi komponen komputer di sekolah YPMNI Bina wankita timika</p>
+        </article>
+
+        <article class="panel mini-record reveal">
+          <span>ACHIEVEMENT 03</span>
+          <h3>Tahun dan peringkat</h3>
+          <p>2026</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section class="content-section section-wrap" id="skills">
+      <div class="section-title reveal">
+        <span>07 / CAPABILITY</span>
+        <h2>KEAHLIAN & <em>BAHASA</em></h2>
+        <p>Kemampuan teknis, soft skill, bahasa, dan perangkat lunak.</p>
+      </div>
+
+        <article class="panel reveal">
+        <div class="panel-heading">
+          <b>ABILITY ASSESSMENT</b>
+          <span class="count-tag">MIN. 6 DATA</span>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill">
+            <div><b>HTML</b><span>40%</span></div>
+            <div class="skill-track"><i style="--skill:40%"></i></div>
+            <small>WEB</small>
+          </div>
+
+           <div class="skill">
+            <div><b>CSS</b><span>40%</span></div>
+            <div class="skill-track"><i style="--skill:40%"></i></div>
+            <small>DESIGN</small>
+          </div>
+
+           <div class="skill">
+            <div><b>JavaScript</b><span>40%</span></div>
+            <div class="skill-track"><i style="--skill:40%"></i></div>
+            <small>PROGRAMMING</small>
+          </div>
+
+           <div class="skill">
+            <div><b>Komunikasi</b><span>50%</span></div>
+            <div class="skill-track"><i style="--skill:50%"></i></div>
+            <small>SOFT SKILL</small>
+          </div>
+          
+          <div class="skill">
+            <div><b>Bahasa Indonesia</b><span>100%</span></div>
+            <div class="skill-track"><i style="--skill:100%"></i></div>
+            <small>LANGUAGE</small>
+          </div>
+
+          <div class="skill">
+            <div><b>Bahasa Inggris</b><span>55%</span></div>
+            <div class="skill-track"><i style="--skill:55%"></i></div>
+            <small>LANGUAGE</small>
+          </div>
+        </div>
+
+        <p class="software-list">
+          <b>PERANGKAT LUNAK:</b>
+          <div class="skill">
+            <div><b>VS Code</b><span>40%</span></div>
+            <div class="skill-track"><i style="--skill:40%"></i></div>
+          </div>
+
+          <div class="skill">
+            <div><b>Microsoft Word</b><span>50%</span></div>
+            <div class="skill-track"><i style="--skill:50%"></i></div>
+          </div>
+
+          <div class="skill">
+            <div><b>Microsoft PowerPoint</b><span>40%</span></div>
+            <div class="skill-track"><i style="--skill:40%"></i></div>
+          </div>
+
+          <div class="skill">
+            <div><b>Canva</b><span>40%</span></div>
+            <div class="skill-track"><i style="--skill:40%"></i></div>
+          </div>
+        </p>
+
+       
+      </article>
+    </section>
+
+     <!-- PENGALAMAN DAN PROYEK -->
+    <section class="content-section alt-section section-wrap" id="experience">
+      <div class="section-title reveal">
+        <span>08 / PROJECT LOG</span>
+        <h2>PENGALAMAN & <em>PROYEK</em></h2>
+        <p>Pengalaman kerja, proyek pribadi, dan kegiatan sosial.</p>
+      </div>
+
+      <div class="grid three-col">
+        <article class="panel mini-record reveal">
+          <span>EXPERIENCE 01</span>
+          <h3>Magang / kerja paruh waktu</h3>
+          <p>Ithsaninfotika</p>
+        </article> 
+      </div>
+    </section>
+
+     <!-- PROFIL PRIBADI -->
+    <section class="content-section section-wrap" id="about">
+      <div class="section-title reveal">
+        <span>09 / PERSONAL NOTES</span>
+        <h2>PROFIL <em>PRIBADI</em></h2>
+        <p>Minat, tujuan, nilai, dan deskripsi singkat diri.</p>
+      </div>
+
+       <div class="grid two-col">
+        <article class="panel reveal">
+          <div class="panel-heading">
+            <b>PERSONAL INTEREST</b>
+            <span class="count-tag">MIN. 5 DATA</span>
+          </div>
+
+           <dl class="data-list">
+            <div><dt>Hobi dan minat</dt><dd>Membaca, bermain game, menulis novel</dd></div>
+            <div><dt>Motto hidup</dt><dd>Jangan selalu jadi orang baik</dd></div>
+            <div><dt>Cita-cita / rencana karier</dt><dd>jadi gamer(amiin)</dd></div>
+            <div><dt>Kelebihan</dt><dd>kreatif, mudah akrab dengan orang baru</dd></div>
+            <div><dt>Hal yang ingin diperbaiki</dt><dd>berusaha untuk tidak mudah emosi</dd></div>
+          </dl>
+        </article>
+
+         <article class="panel reveal">
+          <div class="panel-heading">
+            <b>ABOUT THE USER</b>
+            <span class="panel-code">BIO 001</span>
+          </div>
+
+          <p class="about-copy">
+            Saya hanya mahasiswa biasa yang memiliki kekurangan dalam pengendalian emosi hingga mudah untuk tersulut emosi, saat ini saya sedang berusaha memperbaiki kendali emosi saya sendiri. Saya memiliki beberapa minat pada sesuatu, entah itu membaca,menonton atau main game. Dari hobi saya yang suka bermain game, sasya ingin bisa menjadi seorang gamer suatu saat nanti.
+          </p>
+
+          <blockquote>
+            “Usaha tidak mengkhiati hasil, hanya kita yang memiliki ekpetasi yang terlalu tinggi”
+          </blockquote>
+        </article>
+      </div>
+    </section>
+
+     <!-- KONTAK -->
+    <section class="content-section alt-section section-wrap" id="contact">
+      <div class="section-title reveal">
+        <span>10 / COMMUNICATION</span>
+        <h2>HUBUNGI <em>SAYA</em></h2>
+        <p>Kirim pesan melalui formulir kontak.</p>
+      </div>
+
+        <div class="grid contact-grid">
+        <article class="panel contact-info reveal">
+          <span class="eyebrow">COMMUNICATION CHANNEL</span>
+          <h3>LET'S<br><em>CONNECT.</em></h3>
+
+           <p>
+            Terima kasih telah mengunjungi arsip pribadi saya.
+            Silakan kirim pesan melalui formulir di samping.
+          </p>
+
+          <div class="channel-status">
+            <span class="status-dot"></span> CHANNEL READY
+          </div>
+        </article>
+
+        <form class="panel contact-form reveal" id="contactForm" novalidate>
+          <div class="panel-heading">
+            <b>MESSAGE TRANSMISSION</b>
+            <span class="count-tag">FORM 001</span>
+          </div>
+
+           <label for="senderName">Name</label>
+          <input id="senderName" name="name" type="text" placeholder="Tyas disini" required>
+
+          <label for="senderEmail">E-mail</label>
+          <input id="senderEmail" name="email" type="email" placeholder="nusantaratyas@gmail.com" required>
+
+           <label for="senderSubject">Subjek</label>
+          <input id="senderSubject" name="subject" type="text" placeholder="Berjuanglah" required>
+
+          <label for="senderMessage">Pesan</label>
+          <textarea id="senderMessage" name="message" rows="5" placeholder="Kirim pesan disini" required></textarea>
+
+           <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+
+          <button class="button button-red submit-button" type="submit">
+            VALIDATE & SEND <span>↗</span>
+          </button>
+
+          </form>
+      </div>
+    </section>
+      </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="#home">
+      <span class="brand-icon">◆</span> CONSTRUCT <b>ARCHIVE</b>
+    </a>
+
+    <p>PERSONAL DATABASE SYSTEM © <span id="yearNow"></span></p>
+    <span class="footer-state">SYSTEM NORMAL / END OF RECORD</span>
+  </footer>
+  <button class="back-top" id="backTop" type="button" aria-label="Kembali ke atas">↑</button>
+</body>
+</html>
